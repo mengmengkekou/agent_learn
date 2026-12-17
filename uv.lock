@@ -7,6 +7,7 @@ name = "agent-lab"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "field" },
     { name = "httpx" },
     { name = "openai" },
     { name = "pydantic" },
@@ -17,6 +18,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "field", specifier = ">=0.2.0" },
     { name = "httpx", specifier = ">=0.29.0" },
     { name = "openai", specifier = ">=3.68.0" },
     { name = "pydantic", specifier = ">=2.14.4" },
@@ -64,6 +66,12 @@ sdist = { url = "https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl", hash = "sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6", size = 25335, upload-time = "2022-10-25T02:36:20.889Z" },
 ]
+
+[[package]]
+name = "field"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/5e/51/55bd7485e2b45cd1f4cfb95526a478e956979ae71d080feadcde14c020fe/field-0.2.0.tar.gz", hash = "sha256:29394bc076ac37e1b40aa5d9249d8a60056f244bf6167d29cc66ec9d6b7dd182", size = 18325, upload-time = "2015-04-08T00:08:42.168Z" }
 
 [[package]]
 name = "h11"

@@ -2,7 +2,7 @@ import os
 import time
 
 from dotenv import load_dotenv
-from openai import OpenAI,OpenAIError
+from openai import OpenAI, OpenAIError
 
 #加载apikey文件
 load_dotenv()
@@ -60,5 +60,5 @@ try:
 
     print("\n请求成功！")
 
-except OpenAIError as e:
+except OpenAIError:
     print("调用失败")
